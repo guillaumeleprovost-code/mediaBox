@@ -1,12 +1,3 @@
-id:"1"
-type:"document"
-titre:"Cours PHP"
-mots-cles:"développement, web, php"
-description:"Cours complet sur PHP avec
-plusieurs chapitres et exemples pratiques."
-fichier:"document_1.pdf"
-date:"2025-11-14"
-
 id:"2"
 type:"favori"
 titre:"10 règles d’or en matière de sécurité numérique"
